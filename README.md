@@ -7,7 +7,9 @@ The goal was to make TNC3L easier to use and maintain from a hardware perspectiv
 not to change/rewrite firmware developed for TNC3.  This would ensure application compatibility, 
 including TNC3 firmware updates.  TNC3L is open-sourced and licensed under GPL-3.0.  This 
 repository is a fork of 
+ [Mobilinkd TNC3 Repository](https://github.com/mobilinkd/tnc3-firmware)
 
+ 
  TNC3L hardware specific files are in the TNC3L repository directory.  PCB files,
  schematics, BOM, and 3D printer STL files are included.
  
