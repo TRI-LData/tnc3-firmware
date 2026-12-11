@@ -1,6 +1,6 @@
 # TNC3L
 # !!! THIS RESPOSITORY IS WORK INPROGRESS !!!
-## Current Status: Repository work and TNC3L prep for FCC testing
+## Current Status: Repository Updates
 
 TNC3L was developed as an enhanced hardware version of Mobilinkd’s open-sourced TNC3.  
 The goal was to make TNC3L easier to use and maintain from a hardware perspective and 
@@ -11,7 +11,7 @@ repository is a fork of
  TNC3L hardware specific files are in the TNC3L repository directory.  PCB files,
  schematics, BOM, and 3D printer STL files are included.
  
-## TNC3L FCC
+## TNC3L FCC Compliant
 ![TNC3L FCC](/assets/images/TNC3L_FCC_Logo.png)
 
 (FCC info here)
