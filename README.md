@@ -12,7 +12,7 @@ repository is a fork of
  schematics, BOM, and 3D printer STL files are included.
  
 ## TNC3L FCC
-![TNC3L FCC](/assets/images/TNC3L_FCC_Logo.jpg)
+![TNC3L FCC](/assets/images/TNC3L_FCC_Logo.png)
 
 (FCC info here)
 
