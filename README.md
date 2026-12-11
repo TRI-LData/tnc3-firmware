@@ -8,10 +8,16 @@ not to change/rewrite firmware developed for TNC3.  This would ensure applicatio
 including TNC3 firmware updates.  TNC3L is open-sourced and licensed under GPL-3.0.  This 
 repository is a fork of 
 
- [Mobilinkd TNC3 Repository](https://github.com/mobilinkd/tnc3-firmware)
-
  TNC3L hardware specific files are in the TNC3L repository directory.  PCB files,
  schematics, BOM, and 3D printer STL files are included.
+ 
+## TNC3L FCC
+![TNC3L FCC](/assets/images/TNC3L_FCC_Logo.jpg)
+
+(FCC info here)
+
+TNC3L has been tested by an independent lab (BACL) and is FCC compliant.
+
 
 ## TNC3L and TNC3 Differences
 
@@ -43,8 +49,8 @@ are visible and accessible from the front of the HT.
 ### Rechargeable/Replaceable Battery
 TNC3L uses a standard 14500 lithium Ion 3.7V battery.  Battery protection and
 charging are provided on the circuit board.  Discharged batteries can be replaced without tools or 
-charged via the USB port.  The TNC3L circuit board can accommodate other batteries 
-size with higher capacities.   However, the standard enclosure is designed for 
+charged via the USB port.  The TNC3L circuit board can accommodate other battery 
+sizes with higher capacities.   However, the standard enclosure is designed for 
 14500 batteries only.
 
 ### Power button
