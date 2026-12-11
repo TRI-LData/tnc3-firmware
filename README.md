@@ -14,7 +14,7 @@ repository is a fork of
 ## TNC3L FCC Compliant
 ![TNC3L FCC](/assets/images/TNC3L_FCC_Logo.png)
 
-(FCC info here)
+(FCC info here after we have the final report from BACL)
 
 TNC3L has been tested by an independent lab (BACL) and is FCC compliant.
 
