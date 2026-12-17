@@ -130,4 +130,4 @@ NOTE: This equipment has been tested and found to comply with the limits for a C
 
 ## Modifications (§15.21): 
 Changes or modifications not expressly approved by the party responsible for compliance could void the user's authority to operate the equipment.
-![TNC3L FCC](/assets/images/TNC3L_FCC_Certificate.pdf)
+![TNC3L FCC](/assets/images/TNC3L_FCC_Certificates.pdf)
