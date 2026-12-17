@@ -1,17 +1,23 @@
 # TNC3L
 # !!! THIS RESPOSITORY IS WORK INPROGRESS !!!
-## Current Status: Repository work and TNC3L prep for FCC testing
+## Current Status: Repository Updates
 
 TNC3L was developed as an enhanced hardware version of Mobilinkd’s open-sourced TNC3.  
 The goal was to make TNC3L easier to use and maintain from a hardware perspective and 
 not to change/rewrite firmware developed for TNC3.  This would ensure application compatibility, 
 including TNC3 firmware updates.  TNC3L is open-sourced and licensed under GPL-3.0.  This 
 repository is a fork of 
-
  [Mobilinkd TNC3 Repository](https://github.com/mobilinkd/tnc3-firmware)
 
+ 
  TNC3L hardware specific files are in the TNC3L repository directory.  PCB files,
  schematics, BOM, and 3D printer STL files are included.
+ 
+## TNC3L FCC Compliant
+
+TNC3L was tested and found FCC compliant by Bay Area Compliance Laboratories Corp. (BACL).
+See below for more information.
+
 
 ## TNC3L and TNC3 Differences
 
@@ -43,8 +49,8 @@ are visible and accessible from the front of the HT.
 ### Rechargeable/Replaceable Battery
 TNC3L uses a standard 14500 lithium Ion 3.7V battery.  Battery protection and
 charging are provided on the circuit board.  Discharged batteries can be replaced without tools or 
-charged via the USB port.  The TNC3L circuit board can accommodate other batteries 
-size with higher capacities.   However, the standard enclosure is designed for 
+charged via the USB port.  The TNC3L circuit board can accommodate other battery 
+sizes with higher capacities.   However, the standard enclosure is designed for 
 14500 batteries only.
 
 ### Power button
@@ -98,3 +104,30 @@ Please refer to Mobilinkd's TNC3 GitHub repository for building and installing f
 directly from their repository, use the firmware source provided in this repository.
 
  [Mobilinkd TNC3 Repository](https://github.com/mobilinkd/tnc3-firmware)    
+
+
+ 
+# Supplier's Declaration of Conformity
+47 CFR § 2.1077 Compliance Information
+
+![TNC3L FCC](/assets/images/TNC3L_FCC_Logo.png)
+
+## Unique Identifier: TNC3L
+## Responsible Party – U.S. Contact Information:
+Tri-L Data Systems, Inc.
+98-025 Hekaha Street, Ste 5, Aiea Hawaii  96701
+Tel: (808) 671-5133 / www.tri-ldata.com
+
+## FCC Compliance Statement:
+This device complies with Part 15 of the FCC Rules. Operation is subject to the following two conditions: (1) This device may not cause harmful interference, and (2) this device must accept any interference received, including interference that may cause undesired operation.
+
+## Class B statement (for consumer/residential products, §15.105(b)):
+NOTE: This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation. This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
+– Reorient or relocate the receiving antenna.
+– Increase the separation between the equipment and receiver.
+– Connect the equipment into an outlet on a circuit different from that to which the receiver is connected.
+– Consult the dealer or an experienced radio/TV technician for help.
+
+## Modifications (§15.21): 
+Changes or modifications not expressly approved by the party responsible for compliance could void the user's authority to operate the equipment.
+![TNC3L FCC](/assets/images/TNC3L_FCC_Certificate.pdf)
