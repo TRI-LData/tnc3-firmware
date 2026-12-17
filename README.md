@@ -105,10 +105,12 @@ directly from their repository, use the firmware source provided in this reposit
 
  [Mobilinkd TNC3 Repository](https://github.com/mobilinkd/tnc3-firmware)    
 
-![TNC3L FCC](/assets/images/TNC3L_FCC_Logo.png)
+
  
 # Supplier's Declaration of Conformity
 47 CFR § 2.1077 Compliance Information
+
+![TNC3L FCC](/assets/images/TNC3L_FCC_Logo.png)
 
 ## Unique Identifier: TNC3L
 ## Responsible Party – U.S. Contact Information:
